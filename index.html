@@ -8,7 +8,7 @@
 <meta property="og:title" content="2027">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://example.com/">
-<meta property="og:image" content="https://example.com/assets/og-2027.jpg">
+<meta property="og:image" content="https://example.com/assets/og-2027.svg">
 <meta name="twitter:card" content="summary_large_image">
 <script>
   /* 2027年1月1日0時（日本時間）まではカウントダウン画面を表示する */
@@ -212,7 +212,7 @@
   <section class="assemble" id="assemble">
     <div class="board-wrap">
       <div class="board" id="board">
-        <img class="board-final" id="board-final" src="assets/collage-only.jpg"
+        <img class="board-final" id="board-final" src="assets/collage-only.svg"
              alt="2026年に撮った写真47枚をまとめた、2027年の年始のあいさつ画像">
       </div>
     </div>
@@ -293,7 +293,7 @@ function startSite(){
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var mild = false;
   try { mild = localStorage.getItem("reduce-motion") === "1"; } catch(e) {}
-  function src(p){ return "assets/photos/" + p.n + ".jpg"; }
+  function src(p){ return "assets/photos/" + p.n + ".svg"; }
   function img(p, lazy){
     var i = document.createElement("img");
     i.src = src(p); i.alt = "";
