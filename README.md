@@ -5,6 +5,7 @@
 
 ## 使い方
 
+0. プレースホルダー画像を生成する: `pip install Pillow && python3 generate_placeholders.py`（フォントは `assets/fonts/` にしっぽり明朝・Zen角ゴシックNewのwoff2を置く。無くても端末フォントで表示される）
 1. `assets/photos/` の画像47枚を自分の写真に差し替える（ファイル名はそのまま、または `index.html` 内の `PHOTOS` 配列を書き換える）
 2. `assets/collage-only.jpg`（集結後の完成画像）、`assets/newyear-2027.jpg`、`assets/og-2027.jpg` を差し替える
 3. `index.html` の挨拶文・名前・年号・リンク（𝕏 / GitHub）・フッターを書き換える
