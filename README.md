@@ -1,5 +1,7 @@
 # New Year Greeting Site Template
 
+日本語 | [English](README.en.md)
+
 写真47枚を使った新年挨拶サイトのテンプレートです。
 画像と文章はすべてプレースホルダー（空データ）に置き換えてあります。
 
