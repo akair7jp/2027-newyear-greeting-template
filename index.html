@@ -13,7 +13,7 @@
 <script>
   /* 2027年1月1日0時（日本時間）まではカウントダウン画面を表示する */
   window.__NEWYEAR_TARGET__ = Date.parse("2027-01-01T00:00:00+09:00");
-  if (Date.now() < window.__NEWYEAR_TARGET__) {
+  if (Date.now() < window.__NEWYEAR_TARGET__ && !/[?&]preview=1/.test(location.search)) {
     document.documentElement.classList.add("counting");
     document.title = "2027";
   }
